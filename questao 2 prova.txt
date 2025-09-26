@@ -1,0 +1,25 @@
+import java.util.Scanner;
+public class raimundo{
+    public static void main(String[] args){
+        Scanner dteclado=new Scanner(System.in);
+    double celsius,fahrenheit,kelvin;
+    
+      System.out.println("digite a temperatura:");
+       celsius= dteclado.nextDouble();
+      fahrenheit=(celsius*9/5)+32;
+      kelvin=celsius + 273.15;
+      System.out.println("a temperatura celsius:"+ celsius);
+      System.out.println("a temperatura fahrenheit:"+ fahrenheit);
+      System.out.println("a temperatura kelvin:"+ kelvin);
+      
+    }
+}
+  
+  
+  
+  
+  
+  
+  
+  
+  

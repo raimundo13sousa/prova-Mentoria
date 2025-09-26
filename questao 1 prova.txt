@@ -1,0 +1,40 @@
+import java.util.Scanner;
+public class entradadedados{
+    public static void main(String[] args){
+        Scanner dteclado=new Scanner(System.in);
+    double nota1,nota2,nota3,nota4, nota5, nota6,nota7, nota8,bimestre1,bimestre2, bimestre3,bimestre4,simestre1,simestre2,notafinal;
+    
+    
+      System.out.println("digite a primeira nota 1");
+       nota1= dteclado.nextDouble();
+      System.out.println("digite nota 2");
+       nota2= dteclado.nextDouble();
+      System.out.println("digite nota 3");
+        nota3= dteclado.nextDouble();
+      System.out.println("digite nota 4");
+        nota4= dteclado.nextDouble();
+      System.out.println("digite nota 5");
+        nota5= dteclado.nextDouble();
+      System.out.println("digite nota 6");
+        nota6= dteclado.nextDouble();
+      System.out.println("digite nota 7");
+        nota7= dteclado.nextDouble();
+      System.out.println("digite nota 8");
+        nota8= dteclado.nextDouble();
+     bimestre1=(nota1 +nota2)/2;
+     bimestre2=(nota3 +nota4)/2;
+     bimestre3=(nota5 +nota6)/2;
+     bimestre4=(nota7 +nota8)/2;
+     simestre1=(bimestre1 +bimestre2)/2;
+     simestre2=(bimestre3 +bimestre4)/2;
+     notafinal=(simestre1+simestre2)/2;
+     System.out.println("essa e a media do bimestre1"+bimestre1);
+     System.out.println("essa e a media do bimestre2"+bimestre2);
+     System.out.println("essa e a media do simestre1"+simestre1);
+     System.out.println("essa e a media do bimestre3"+bimestre3);
+     System.out.println("essa e a media do simestre4"+bimestre4);
+     System.out.println("essa e a media do simestre2"+simestre2);
+     System.out.println("essa e a notafinal "+ notafinal);
+    }
+}
+  
